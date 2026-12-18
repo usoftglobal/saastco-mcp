@@ -1,0 +1,57 @@
+{
+  "name": "saastco-mcp",
+  "version": "1.0.0",
+  "description": "Open-source CLI and MCP server for true B2B SaaS Total Cost of Ownership (TCO) — modeling fixed seat-bucket waste, AI add-ons, SAML SSO taxes, VoIP A2P 10DLC & telecom fees, and compliance packs across 26 vendors. Backed by SaaSTCO.com.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "saastco-mcp": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "README.md",
+    "LICENSE",
+    "smithery.yaml",
+    "server.json"
+  ],
+  "mcpName": "io.github.usoftglobal/saastco-mcp",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "saastco",
+    "saas-tco",
+    "saas-pricing",
+    "seat-buckets",
+    "sso-tax",
+    "voip-10dlc",
+    "ai-addon-cost",
+    "finops",
+    "procurement",
+    "cli"
+  ],
+  "homepage": "https://saastco.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usoftglobal/saastco-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/usoftglobal/saastco-mcp/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/cli.js mcp"
+  }
+}

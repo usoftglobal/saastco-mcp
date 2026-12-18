@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.usoftglobal/saastco-mcp",
+  "title": "SaaSTCO True B2B SaaS Cost & Hidden Fee Calculator MCP",
+  "description": "Audit real B2B SaaS Year-1 and Year-2 TCO across 26 CRM, VoIP, Helpdesk, and Project Management vendors — exposing seat-bucket phantom seats, AI add-ons, SAML SSO taxes, VoIP A2P 10DLC, and compliance fees.",
+  "version": "1.0.0",
+  "websiteUrl": "https://saastco.com",
+  "repository": {
+    "url": "https://github.com/usoftglobal/saastco-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "saastco-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
