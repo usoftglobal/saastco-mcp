@@ -9,7 +9,7 @@
     ".": "./src/index.js"
   },
   "bin": {
-    "saastco-mcp": "./bin/cli.js"
+    "saastco-mcp": "bin/cli.js"
   },
   "files": [
     "bin",
